@@ -1,0 +1,10 @@
+PASS  Entered = inside + exited, and completed <= entered, in every run
+PASS  Waiting times and utilization are within valid ranges
+PASS  Flowchart block counts match the statistics at every minute of every run
+PASS  Zero demand: nobody enters and all averages are 0
+PASS  Very low demand: runs with almost no queue
+PASS  High demand: longer queue and wait than normal demand
+PASS  Cashiers 1, 3, 5: waiting time does not increase
+PASS  Cashiers 1, 3, 5: utilization decreases
+PASS  Same customers arrive whatever the number of cashiers
+PASS  Repeated runs with the same seed give identical results
